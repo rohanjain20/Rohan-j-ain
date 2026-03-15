@@ -1,11 +1,11 @@
-# Rohan-j-ain
-# Hi, I'm Rohan Jain 👋
+ Rohan-j-ain
+Hi, I'm Rohan Jain 
 
-💼 Former Process Engineer with 5+ Years Experience  
-🚀 Transitioning into Generative AI Engineering  
-🧠 Building Production-Ready AI Systems  
+ Former Process Engineer with 5+ Years Experience  
+ Transitioning into Generative AI Engineering  
+ Building Production-Ready AI Systems  
 
-## 🔥 Core Skills
+ Core Skills
 
 - Python
 - Machine Learning
@@ -20,24 +20,20 @@
 - AI Agents
 - FastAPI / Streamlit
 
-## 🏭 Domain Expertise
+ Domain Expertise
 
 Industrial & Manufacturing Systems  
 Process Optimization  
 Failure Analysis  
 
-## 🚀 Featured Projects
+ Featured Projects
 
-📄 Enterprise Document Chatbot (RAG)  
-🤖 Autonomous AI Agent  
-🏭 Predictive Maintenance AI  
-🧾 Resume Analyzer using LLM  
+ Enterprise Document Chatbot (RAG)  
+ Autonomous AI Agent  
+ Predictive Maintenance AI  
+ Resume Analyzer using LLM  
 
-## 🎯 Career Goal
+ Career Goal
 
 To build AI systems that solve real-world industrial problems at scale.
 
-## 📫 Contact
-
-LinkedIn: (add link)
-Email: (optional)
